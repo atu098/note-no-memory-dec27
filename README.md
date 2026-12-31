@@ -1,0 +1,4 @@
+# note-no-memory-dec27
+[![make.fun · u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772](https://make.fun/badge/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772.svg)](https://make.fun/competitions/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772?utm_source=github&utm_medium=readme&utm_campaign=note-no-memory-dec27)
+[![make.fun](https://make.fun/badge/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772/atu098/note-no-memory-dec27/rank.svg)](https://make.fun/competitions/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772?utm_source=github&utm_medium=readme&utm_campaign=note-no-memory-dec27)
+[![reward](https://make.fun/badge/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772/atu098/note-no-memory-dec27/reward.svg)](https://make.fun/competitions/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772?utm_source=github&utm_medium=readme&utm_campaign=note-no-memory-dec27)
